@@ -1,2037 +1,2045 @@
 {
-  "generated_at": "2026-11-30T14:43:30.475008",
+  "generated_at": "2026-12-07T14:26:45.205087",
   "current_week": {
-    "start": "2026-11-30",
-    "end": "2026-12-06",
+    "start": "2026-12-07",
+    "end": "2026-12-13",
     "forecasts": [
       {
-        "datetime": "2026-11-30 00:00:00",
-        "predicted": 2953.06,
+        "datetime": "2026-12-07 00:00:00",
+        "predicted": 3057.72,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 01:00:00",
-        "predicted": 2903.4,
+        "datetime": "2026-12-07 01:00:00",
+        "predicted": 3007.36,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 02:00:00",
-        "predicted": 2855.25,
+        "datetime": "2026-12-07 02:00:00",
+        "predicted": 2957.94,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 03:00:00",
-        "predicted": 2786.49,
+        "datetime": "2026-12-07 03:00:00",
+        "predicted": 2888.1,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 04:00:00",
-        "predicted": 2731.59,
+        "datetime": "2026-12-07 04:00:00",
+        "predicted": 2833.01,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 05:00:00",
-        "predicted": 2749.33,
+        "datetime": "2026-12-07 05:00:00",
+        "predicted": 2851.71,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 06:00:00",
-        "predicted": 2857.88,
+        "datetime": "2026-12-07 06:00:00",
+        "predicted": 2962.16,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 07:00:00",
-        "predicted": 2999.92,
+        "datetime": "2026-12-07 07:00:00",
+        "predicted": 3106.5,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 08:00:00",
-        "predicted": 3075.21,
+        "datetime": "2026-12-07 08:00:00",
+        "predicted": 3183.88,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 09:00:00",
-        "predicted": 3016.35,
+        "datetime": "2026-12-07 09:00:00",
+        "predicted": 3126.47,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 10:00:00",
-        "predicted": 2843.69,
+        "datetime": "2026-12-07 10:00:00",
+        "predicted": 2954.42,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 11:00:00",
-        "predicted": 2653.34,
+        "datetime": "2026-12-07 11:00:00",
+        "predicted": 2763.98,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 12:00:00",
-        "predicted": 2551.5,
+        "datetime": "2026-12-07 12:00:00",
+        "predicted": 2661.73,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 13:00:00",
-        "predicted": 2591.53,
+        "datetime": "2026-12-07 13:00:00",
+        "predicted": 2701.52,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 14:00:00",
-        "predicted": 2760.41,
+        "datetime": "2026-12-07 14:00:00",
+        "predicted": 2870.58,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 15:00:00",
-        "predicted": 3011.26,
+        "datetime": "2026-12-07 15:00:00",
+        "predicted": 3121.83,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 16:00:00",
-        "predicted": 3299.92,
+        "datetime": "2026-12-07 16:00:00",
+        "predicted": 3410.55,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 17:00:00",
-        "predicted": 3591.13,
+        "datetime": "2026-12-07 17:00:00",
+        "predicted": 3700.94,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 18:00:00",
-        "predicted": 3841.19,
+        "datetime": "2026-12-07 18:00:00",
+        "predicted": 3949.21,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 19:00:00",
-        "predicted": 3992.34,
+        "datetime": "2026-12-07 19:00:00",
+        "predicted": 4098.15,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 20:00:00",
-        "predicted": 3999.6,
+        "datetime": "2026-12-07 20:00:00",
+        "predicted": 4103.67,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 21:00:00",
-        "predicted": 3869.72,
+        "datetime": "2026-12-07 21:00:00",
+        "predicted": 3973.13,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 22:00:00",
-        "predicted": 3669.87,
+        "datetime": "2026-12-07 22:00:00",
+        "predicted": 3773.63,
         "actual": null
       },
       {
-        "datetime": "2026-11-30 23:00:00",
-        "predicted": 3487.46,
+        "datetime": "2026-12-07 23:00:00",
+        "predicted": 3591.87,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 00:00:00",
-        "predicted": 3370.72,
+        "datetime": "2026-12-08 00:00:00",
+        "predicted": 3475.28,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 01:00:00",
-        "predicted": 3302.95,
+        "datetime": "2026-12-08 01:00:00",
+        "predicted": 3406.78,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 02:00:00",
-        "predicted": 3234.81,
+        "datetime": "2026-12-08 02:00:00",
+        "predicted": 3337.34,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 03:00:00",
-        "predicted": 3144.4,
+        "datetime": "2026-12-08 03:00:00",
+        "predicted": 3245.81,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 04:00:00",
-        "predicted": 3066.43,
+        "datetime": "2026-12-08 04:00:00",
+        "predicted": 3167.6,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 05:00:00",
-        "predicted": 3059.9,
+        "datetime": "2026-12-08 05:00:00",
+        "predicted": 3161.98,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 06:00:00",
-        "predicted": 3143.24,
+        "datetime": "2026-12-08 06:00:00",
+        "predicted": 3247.16,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 07:00:00",
-        "predicted": 3259.4,
+        "datetime": "2026-12-08 07:00:00",
+        "predicted": 3365.55,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 08:00:00",
-        "predicted": 3308.36,
+        "datetime": "2026-12-08 08:00:00",
+        "predicted": 3416.53,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 09:00:00",
-        "predicted": 3223.0,
+        "datetime": "2026-12-08 09:00:00",
+        "predicted": 3332.54,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 10:00:00",
-        "predicted": 3023.9,
+        "datetime": "2026-12-08 10:00:00",
+        "predicted": 3133.97,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 11:00:00",
-        "predicted": 2807.43,
+        "datetime": "2026-12-08 11:00:00",
+        "predicted": 2917.31,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 12:00:00",
-        "predicted": 2680.0,
+        "datetime": "2026-12-08 12:00:00",
+        "predicted": 2789.39,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 13:00:00",
-        "predicted": 2695.22,
+        "datetime": "2026-12-08 13:00:00",
+        "predicted": 2804.27,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 14:00:00",
-        "predicted": 2840.27,
+        "datetime": "2026-12-08 14:00:00",
+        "predicted": 2949.39,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 15:00:00",
-        "predicted": 3068.45,
+        "datetime": "2026-12-08 15:00:00",
+        "predicted": 3177.88,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 16:00:00",
-        "predicted": 3335.78,
+        "datetime": "2026-12-08 16:00:00",
+        "predicted": 3445.17,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 17:00:00",
-        "predicted": 3607.17,
+        "datetime": "2026-12-08 17:00:00",
+        "predicted": 3715.62,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 18:00:00",
-        "predicted": 3839.04,
+        "datetime": "2026-12-08 18:00:00",
+        "predicted": 3945.59,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 19:00:00",
-        "predicted": 3973.75,
+        "datetime": "2026-12-08 19:00:00",
+        "predicted": 4077.99,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 20:00:00",
-        "predicted": 3966.41,
+        "datetime": "2026-12-08 20:00:00",
+        "predicted": 4068.79,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 21:00:00",
-        "predicted": 3823.84,
+        "datetime": "2026-12-08 21:00:00",
+        "predicted": 3925.46,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 22:00:00",
-        "predicted": 3613.26,
+        "datetime": "2026-12-08 22:00:00",
+        "predicted": 3715.11,
         "actual": null
       },
       {
-        "datetime": "2026-12-01 23:00:00",
-        "predicted": 3422.09,
+        "datetime": "2026-12-08 23:00:00",
+        "predicted": 3524.49,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 00:00:00",
+        "datetime": "2026-12-09 00:00:00",
+        "predicted": 3401.01,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 01:00:00",
+        "predicted": 3327.57,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 02:00:00",
+        "predicted": 3255.09,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 03:00:00",
+        "predicted": 3162.37,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 04:00:00",
+        "predicted": 3084.7,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 05:00:00",
+        "predicted": 3081.28,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 06:00:00",
+        "predicted": 3170.19,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 07:00:00",
+        "predicted": 3293.68,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 08:00:00",
+        "predicted": 3351.01,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 09:00:00",
+        "predicted": 3274.45,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 10:00:00",
+        "predicted": 3084.22,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 11:00:00",
+        "predicted": 2876.65,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 12:00:00",
+        "predicted": 2758.37,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 13:00:00",
+        "predicted": 2783.28,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 14:00:00",
+        "predicted": 2938.64,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 15:00:00",
+        "predicted": 3177.4,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 16:00:00",
+        "predicted": 3454.82,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 17:00:00",
+        "predicted": 3735.11,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 18:00:00",
+        "predicted": 3974.48,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 19:00:00",
+        "predicted": 4115.68,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 20:00:00",
+        "predicted": 4114.58,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 21:00:00",
+        "predicted": 3978.52,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 22:00:00",
+        "predicted": 3774.52,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-09 23:00:00",
+        "predicted": 3589.23,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 00:00:00",
+        "predicted": 3470.02,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 01:00:00",
+        "predicted": 3399.74,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 02:00:00",
+        "predicted": 3329.28,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 03:00:00",
+        "predicted": 3237.41,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 04:00:00",
+        "predicted": 3159.46,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 05:00:00",
+        "predicted": 3154.64,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 06:00:00",
+        "predicted": 3241.06,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 07:00:00",
+        "predicted": 3361.05,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 08:00:00",
+        "predicted": 3413.92,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 09:00:00",
+        "predicted": 3332.03,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 10:00:00",
+        "predicted": 3135.7,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 11:00:00",
+        "predicted": 2921.35,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 12:00:00",
+        "predicted": 2795.74,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 13:00:00",
+        "predicted": 2812.88,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 14:00:00",
+        "predicted": 2960.16,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 15:00:00",
+        "predicted": 3190.64,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 16:00:00",
+        "predicted": 3459.73,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 17:00:00",
+        "predicted": 3731.75,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 18:00:00",
+        "predicted": 3963.02,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 19:00:00",
+        "predicted": 4096.42,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 20:00:00",
+        "predicted": 4087.93,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 21:00:00",
+        "predicted": 3944.96,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 22:00:00",
+        "predicted": 3734.65,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-10 23:00:00",
+        "predicted": 3543.71,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-11 00:00:00",
+        "predicted": 3419.58,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-11 01:00:00",
+        "predicted": 3345.14,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-11 02:00:00",
+        "predicted": 3271.34,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-11 03:00:00",
+        "predicted": 3176.95,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-11 04:00:00",
+        "predicted": 3097.31,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-11 05:00:00",
+        "predicted": 3091.61,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-11 06:00:00",
+        "predicted": 3177.94,
+        "actual": null
+      },
+      {
+        "datetime": "2026-12-11 07:00:00",
         "predicted": 3298.57,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 01:00:00",
-        "predicted": 3225.96,
+        "datetime": "2026-12-11 08:00:00",
+        "predicted": 3352.77,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 02:00:00",
-        "predicted": 3154.89,
+        "datetime": "2026-12-11 09:00:00",
+        "predicted": 3272.82,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 03:00:00",
-        "predicted": 3063.38,
+        "datetime": "2026-12-11 10:00:00",
+        "predicted": 3078.95,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 04:00:00",
-        "predicted": 2986.05,
+        "datetime": "2026-12-11 11:00:00",
+        "predicted": 2867.49,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 05:00:00",
-        "predicted": 2981.81,
+        "datetime": "2026-12-11 12:00:00",
+        "predicted": 2745.09,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 06:00:00",
-        "predicted": 3068.97,
+        "datetime": "2026-12-11 13:00:00",
+        "predicted": 2765.64,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 07:00:00",
-        "predicted": 3190.32,
+        "datetime": "2026-12-11 14:00:00",
+        "predicted": 2916.41,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 08:00:00",
-        "predicted": 3245.71,
+        "datetime": "2026-12-11 15:00:00",
+        "predicted": 3150.35,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 09:00:00",
-        "predicted": 3167.85,
+        "datetime": "2026-12-11 16:00:00",
+        "predicted": 3422.72,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 10:00:00",
-        "predicted": 2977.17,
+        "datetime": "2026-12-11 17:00:00",
+        "predicted": 3697.71,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 11:00:00",
-        "predicted": 2769.85,
+        "datetime": "2026-12-11 18:00:00",
+        "predicted": 3931.52,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 12:00:00",
-        "predicted": 2652.14,
+        "datetime": "2026-12-11 19:00:00",
+        "predicted": 4066.9,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 13:00:00",
-        "predicted": 2677.45,
+        "datetime": "2026-12-11 20:00:00",
+        "predicted": 4059.7,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 14:00:00",
-        "predicted": 2832.79,
+        "datetime": "2026-12-11 21:00:00",
+        "predicted": 3917.24,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 15:00:00",
-        "predicted": 3071.3,
+        "datetime": "2026-12-11 22:00:00",
+        "predicted": 3706.54,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 16:00:00",
-        "predicted": 3348.81,
+        "datetime": "2026-12-11 23:00:00",
+        "predicted": 3514.22,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 17:00:00",
-        "predicted": 3630.09,
+        "datetime": "2026-12-12 00:00:00",
+        "predicted": 3387.64,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 18:00:00",
-        "predicted": 3871.4,
+        "datetime": "2026-12-12 01:00:00",
+        "predicted": 3309.61,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 19:00:00",
-        "predicted": 4014.95,
+        "datetime": "2026-12-12 02:00:00",
+        "predicted": 3231.03,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 20:00:00",
-        "predicted": 4015.75,
+        "datetime": "2026-12-12 03:00:00",
+        "predicted": 3130.65,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 21:00:00",
-        "predicted": 3880.49,
+        "datetime": "2026-12-12 04:00:00",
+        "predicted": 3043.77,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 22:00:00",
-        "predicted": 3676.28,
+        "datetime": "2026-12-12 05:00:00",
+        "predicted": 3029.6,
         "actual": null
       },
       {
-        "datetime": "2026-12-02 23:00:00",
-        "predicted": 3490.48,
+        "datetime": "2026-12-12 06:00:00",
+        "predicted": 3106.25,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 00:00:00",
-        "predicted": 3371.26,
+        "datetime": "2026-12-12 07:00:00",
+        "predicted": 3216.03,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 01:00:00",
-        "predicted": 3301.85,
+        "datetime": "2026-12-12 08:00:00",
+        "predicted": 3258.28,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 02:00:00",
-        "predicted": 3232.82,
+        "datetime": "2026-12-12 09:00:00",
+        "predicted": 3165.33,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 03:00:00",
-        "predicted": 3142.2,
+        "datetime": "2026-12-12 10:00:00",
+        "predicted": 2957.54,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 04:00:00",
-        "predicted": 3064.62,
+        "datetime": "2026-12-12 11:00:00",
+        "predicted": 2731.34,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 05:00:00",
-        "predicted": 3059.01,
+        "datetime": "2026-12-12 12:00:00",
+        "predicted": 2593.53,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 06:00:00",
-        "predicted": 3143.72,
+        "datetime": "2026-12-12 13:00:00",
+        "predicted": 2598.13,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 07:00:00",
-        "predicted": 3261.59,
+        "datetime": "2026-12-12 14:00:00",
+        "predicted": 2732.58,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 08:00:00",
-        "predicted": 3312.56,
+        "datetime": "2026-12-12 15:00:00",
+        "predicted": 2949.99,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 09:00:00",
-        "predicted": 3229.41,
+        "datetime": "2026-12-12 16:00:00",
+        "predicted": 3205.83,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 10:00:00",
-        "predicted": 3032.66,
+        "datetime": "2026-12-12 17:00:00",
+        "predicted": 3464.47,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 11:00:00",
-        "predicted": 2818.6,
+        "datetime": "2026-12-12 18:00:00",
+        "predicted": 3682.32,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 12:00:00",
-        "predicted": 2693.61,
+        "datetime": "2026-12-12 19:00:00",
+        "predicted": 3802.32,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 13:00:00",
-        "predicted": 2711.19,
+        "datetime": "2026-12-12 20:00:00",
+        "predicted": 3780.53,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 14:00:00",
-        "predicted": 2858.5,
+        "datetime": "2026-12-12 21:00:00",
+        "predicted": 3624.48,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 15:00:00",
-        "predicted": 3088.78,
+        "datetime": "2026-12-12 22:00:00",
+        "predicted": 3401.38,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 16:00:00",
-        "predicted": 3358.02,
+        "datetime": "2026-12-12 23:00:00",
+        "predicted": 3198.06,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 17:00:00",
-        "predicted": 3631.07,
+        "datetime": "2026-12-13 00:00:00",
+        "predicted": 3062.05,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 18:00:00",
-        "predicted": 3864.34,
+        "datetime": "2026-12-13 01:00:00",
+        "predicted": 2976.36,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 19:00:00",
-        "predicted": 4000.16,
+        "datetime": "2026-12-13 02:00:00",
+        "predicted": 2892.03,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 20:00:00",
-        "predicted": 3993.61,
+        "datetime": "2026-12-13 03:00:00",
+        "predicted": 2787.97,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 21:00:00",
-        "predicted": 3851.51,
+        "datetime": "2026-12-13 04:00:00",
+        "predicted": 2699.62,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 22:00:00",
-        "predicted": 3641.06,
+        "datetime": "2026-12-13 05:00:00",
+        "predicted": 2686.27,
         "actual": null
       },
       {
-        "datetime": "2026-12-03 23:00:00",
-        "predicted": 3449.68,
+        "datetime": "2026-12-13 06:00:00",
+        "predicted": 2766.15,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 00:00:00",
-        "predicted": 3325.6,
+        "datetime": "2026-12-13 07:00:00",
+        "predicted": 2881.63,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 01:00:00",
-        "predicted": 3252.1,
+        "datetime": "2026-12-13 08:00:00",
+        "predicted": 2932.09,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 02:00:00",
-        "predicted": 3179.8,
+        "datetime": "2026-12-13 09:00:00",
+        "predicted": 2849.89,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 03:00:00",
-        "predicted": 3086.74,
+        "datetime": "2026-12-13 10:00:00",
+        "predicted": 1955.39,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 04:00:00",
-        "predicted": 3007.54,
+        "datetime": "2026-12-13 11:00:00",
+        "predicted": 1744.98,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 05:00:00",
-        "predicted": 3001.13,
+        "datetime": "2026-12-13 12:00:00",
+        "predicted": 1625.39,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 06:00:00",
-        "predicted": 3085.81,
+        "datetime": "2026-12-13 13:00:00",
+        "predicted": 1650.59,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 07:00:00",
-        "predicted": 3204.41,
+        "datetime": "2026-12-13 14:00:00",
+        "predicted": 1807.89,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 08:00:00",
-        "predicted": 3256.78,
+        "datetime": "2026-12-13 15:00:00",
+        "predicted": 2750.29,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 09:00:00",
-        "predicted": 3175.64,
+        "datetime": "2026-12-13 16:00:00",
+        "predicted": 3033.09,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 10:00:00",
-        "predicted": 2981.43,
+        "datetime": "2026-12-13 17:00:00",
+        "predicted": 3320.5,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 11:00:00",
-        "predicted": 2770.34,
+        "datetime": "2026-12-13 18:00:00",
+        "predicted": 3568.73,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 12:00:00",
-        "predicted": 2648.63,
+        "datetime": "2026-12-13 19:00:00",
+        "predicted": 3720.51,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 13:00:00",
-        "predicted": 2669.7,
+        "datetime": "2026-12-13 20:00:00",
+        "predicted": 3731.67,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 14:00:00",
-        "predicted": 2820.57,
+        "datetime": "2026-12-13 21:00:00",
+        "predicted": 3609.49,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 15:00:00",
-        "predicted": 3054.39,
+        "datetime": "2026-12-13 22:00:00",
+        "predicted": 3420.93,
         "actual": null
       },
       {
-        "datetime": "2026-12-04 16:00:00",
-        "predicted": 3326.97,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-04 17:00:00",
-        "predicted": 3603.07,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-04 18:00:00",
-        "predicted": 3838.96,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-04 19:00:00",
-        "predicted": 3976.82,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-04 20:00:00",
-        "predicted": 3971.65,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-04 21:00:00",
-        "predicted": 3830.13,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-04 22:00:00",
-        "predicted": 3619.37,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-04 23:00:00",
-        "predicted": 3426.67,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 00:00:00",
-        "predicted": 3300.22,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 01:00:00",
-        "predicted": 3223.2,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 02:00:00",
-        "predicted": 3146.19,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 03:00:00",
-        "predicted": 3047.2,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 04:00:00",
-        "predicted": 2960.84,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 05:00:00",
-        "predicted": 2946.03,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 06:00:00",
-        "predicted": 3021.11,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 07:00:00",
-        "predicted": 3128.94,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 08:00:00",
-        "predicted": 3169.42,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 09:00:00",
-        "predicted": 3075.37,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 10:00:00",
-        "predicted": 2867.32,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 11:00:00",
-        "predicted": 2641.57,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 12:00:00",
-        "predicted": 2504.51,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 13:00:00",
-        "predicted": 2509.71,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 14:00:00",
-        "predicted": 2644.34,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 15:00:00",
-        "predicted": 2861.71,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 16:00:00",
-        "predicted": 3117.84,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 17:00:00",
-        "predicted": 3377.67,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 18:00:00",
-        "predicted": 3597.66,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 19:00:00",
-        "predicted": 3720.23,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 20:00:00",
-        "predicted": 3700.54,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 21:00:00",
-        "predicted": 3545.51,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 22:00:00",
-        "predicted": 3322.42,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-05 23:00:00",
-        "predicted": 3118.8,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 00:00:00",
-        "predicted": 2982.99,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 01:00:00",
-        "predicted": 2898.37,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 02:00:00",
-        "predicted": 2815.68,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 03:00:00",
-        "predicted": 2713.08,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 04:00:00",
-        "predicted": 2625.3,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 05:00:00",
-        "predicted": 2611.37,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 06:00:00",
-        "predicted": 2689.73,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 07:00:00",
-        "predicted": 2803.3,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 08:00:00",
-        "predicted": 2852.04,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 09:00:00",
-        "predicted": 2768.77,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 10:00:00",
-        "predicted": 1867.46,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 11:00:00",
-        "predicted": 1657.52,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 12:00:00",
-        "predicted": 1538.71,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 13:00:00",
-        "predicted": 1564.52,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 14:00:00",
-        "predicted": 1722.02,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 15:00:00",
-        "predicted": 2670.95,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 16:00:00",
-        "predicted": 2954.04,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 17:00:00",
-        "predicted": 3242.63,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 18:00:00",
-        "predicted": 3493.0,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 19:00:00",
-        "predicted": 3647.32,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 20:00:00",
-        "predicted": 3660.55,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 21:00:00",
-        "predicted": 3539.36,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 22:00:00",
-        "predicted": 3350.77,
-        "actual": null
-      },
-      {
-        "datetime": "2026-12-06 23:00:00",
-        "predicted": 3182.04,
+        "datetime": "2026-12-13 23:00:00",
+        "predicted": 3252.55,
         "actual": null
       }
     ]
   },
   "last_week_performance": {
-    "week": "2026-11-23 - 2026-11-29",
-    "mape": 97.42,
-    "mae": 710.3,
-    "rmse": 969.71,
+    "week": "2026-11-30 - 2026-12-06",
+    "mape": 27.24,
+    "mae": 619.07,
+    "rmse": 736.79,
     "total_predictions": 168
   },
   "last_week_comparison": [
     {
-      "datetime": "2026-11-23 00:00:00",
-      "predicted": 2930.11,
-      "actual": 2492.08,
-      "error": 438.03,
-      "error_percent": 17.58
+      "datetime": "2026-11-30 00:00:00",
+      "predicted": 2953.06,
+      "actual": 2800.0,
+      "error": 153.06,
+      "error_percent": 5.47
     },
     {
-      "datetime": "2026-11-23 01:00:00",
-      "predicted": 2881.52,
-      "actual": 800.01,
-      "error": 2081.51,
-      "error_percent": 260.19
+      "datetime": "2026-11-30 01:00:00",
+      "predicted": 2903.4,
+      "actual": 2216.0,
+      "error": 687.4,
+      "error_percent": 31.02
     },
     {
-      "datetime": "2026-11-23 02:00:00",
-      "predicted": 2834.9,
-      "actual": 310.01,
-      "error": 2524.89,
-      "error_percent": 814.45
+      "datetime": "2026-11-30 02:00:00",
+      "predicted": 2855.25,
+      "actual": 1400.0,
+      "error": 1455.25,
+      "error_percent": 103.95
     },
     {
-      "datetime": "2026-11-23 03:00:00",
-      "predicted": 2767.16,
-      "actual": 416.53,
-      "error": 2350.63,
-      "error_percent": 564.34
+      "datetime": "2026-11-30 03:00:00",
+      "predicted": 2786.49,
+      "actual": 900.0,
+      "error": 1886.49,
+      "error_percent": 209.61
     },
     {
-      "datetime": "2026-11-23 04:00:00",
-      "predicted": 2711.99,
-      "actual": 300.01,
-      "error": 2411.98,
-      "error_percent": 803.97
+      "datetime": "2026-11-30 04:00:00",
+      "predicted": 2731.59,
+      "actual": 599.46,
+      "error": 2132.13,
+      "error_percent": 355.68
     },
     {
-      "datetime": "2026-11-23 05:00:00",
-      "predicted": 2728.12,
-      "actual": 299.99,
-      "error": 2428.13,
-      "error_percent": 809.4
+      "datetime": "2026-11-30 05:00:00",
+      "predicted": 2749.33,
+      "actual": 750.0,
+      "error": 1999.33,
+      "error_percent": 266.58
     },
     {
-      "datetime": "2026-11-23 06:00:00",
-      "predicted": 2834.39,
-      "actual": 365.59,
-      "error": 2468.8,
-      "error_percent": 675.29
+      "datetime": "2026-11-30 06:00:00",
+      "predicted": 2857.88,
+      "actual": 1350.0,
+      "error": 1507.88,
+      "error_percent": 111.69
     },
     {
-      "datetime": "2026-11-23 07:00:00",
-      "predicted": 2974.47,
-      "actual": 800.01,
-      "error": 2174.46,
-      "error_percent": 271.8
+      "datetime": "2026-11-30 07:00:00",
+      "predicted": 2999.92,
+      "actual": 2500.0,
+      "error": 499.92,
+      "error_percent": 20.0
     },
     {
-      "datetime": "2026-11-23 08:00:00",
-      "predicted": 3048.78,
-      "actual": 2873.0,
-      "error": 175.78,
-      "error_percent": 6.12
+      "datetime": "2026-11-30 08:00:00",
+      "predicted": 3075.21,
+      "actual": 3599.99,
+      "error": 524.78,
+      "error_percent": 14.58
     },
     {
-      "datetime": "2026-11-23 09:00:00",
-      "predicted": 2990.06,
-      "actual": 1400.01,
-      "error": 1590.05,
-      "error_percent": 113.57
+      "datetime": "2026-11-30 09:00:00",
+      "predicted": 3016.35,
+      "actual": 3878.84,
+      "error": 862.49,
+      "error_percent": 22.24
     },
     {
-      "datetime": "2026-11-23 10:00:00",
-      "predicted": 2818.25,
-      "actual": 200.01,
-      "error": 2618.24,
-      "error_percent": 1309.05
+      "datetime": "2026-11-30 10:00:00",
+      "predicted": 2843.69,
+      "actual": 3323.7,
+      "error": 480.01,
+      "error_percent": 14.44
     },
     {
-      "datetime": "2026-11-23 11:00:00",
-      "predicted": 2628.74,
-      "actual": 198.64,
-      "error": 2430.1,
-      "error_percent": 1223.37
+      "datetime": "2026-11-30 11:00:00",
+      "predicted": 2653.34,
+      "actual": 3688.01,
+      "error": 1034.67,
+      "error_percent": 28.06
     },
     {
-      "datetime": "2026-11-23 12:00:00",
-      "predicted": 2527.03,
-      "actual": 172.0,
-      "error": 2355.03,
-      "error_percent": 1369.2
+      "datetime": "2026-11-30 12:00:00",
+      "predicted": 2551.5,
+      "actual": 2800.01,
+      "error": 248.51,
+      "error_percent": 8.88
     },
     {
-      "datetime": "2026-11-23 13:00:00",
-      "predicted": 2566.03,
-      "actual": 200.0,
-      "error": 2366.03,
-      "error_percent": 1183.02
+      "datetime": "2026-11-30 13:00:00",
+      "predicted": 2591.53,
+      "actual": 3325.01,
+      "error": 733.48,
+      "error_percent": 22.06
     },
     {
-      "datetime": "2026-11-23 14:00:00",
-      "predicted": 2732.75,
-      "actual": 302.99,
-      "error": 2429.76,
-      "error_percent": 801.93
+      "datetime": "2026-11-30 14:00:00",
+      "predicted": 2760.41,
+      "actual": 3230.0,
+      "error": 469.59,
+      "error_percent": 14.54
     },
     {
-      "datetime": "2026-11-23 15:00:00",
-      "predicted": 2980.89,
-      "actual": 550.0,
-      "error": 2430.89,
-      "error_percent": 441.98
+      "datetime": "2026-11-30 15:00:00",
+      "predicted": 3011.26,
+      "actual": 3415.18,
+      "error": 403.92,
+      "error_percent": 11.83
     },
     {
-      "datetime": "2026-11-23 16:00:00",
-      "predicted": 3267.23,
-      "actual": 3444.0,
-      "error": 176.77,
-      "error_percent": 5.13
+      "datetime": "2026-11-30 16:00:00",
+      "predicted": 3299.92,
+      "actual": 2999.99,
+      "error": 299.93,
+      "error_percent": 10.0
     },
     {
-      "datetime": "2026-11-23 17:00:00",
-      "predicted": 3557.4,
-      "actual": 3880.99,
-      "error": 323.59,
-      "error_percent": 8.34
+      "datetime": "2026-11-30 17:00:00",
+      "predicted": 3591.13,
+      "actual": 4177.01,
+      "error": 585.88,
+      "error_percent": 14.03
     },
     {
-      "datetime": "2026-11-23 18:00:00",
-      "predicted": 3807.93,
-      "actual": 3400.01,
-      "error": 407.92,
+      "datetime": "2026-11-30 18:00:00",
+      "predicted": 3841.19,
+      "actual": 3990.01,
+      "error": 148.82,
+      "error_percent": 3.73
+    },
+    {
+      "datetime": "2026-11-30 19:00:00",
+      "predicted": 3992.34,
+      "actual": 3550.0,
+      "error": 442.34,
+      "error_percent": 12.46
+    },
+    {
+      "datetime": "2026-11-30 20:00:00",
+      "predicted": 3999.6,
+      "actual": 2899.0,
+      "error": 1100.6,
+      "error_percent": 37.96
+    },
+    {
+      "datetime": "2026-11-30 21:00:00",
+      "predicted": 3869.72,
+      "actual": 3023.6,
+      "error": 846.12,
+      "error_percent": 27.98
+    },
+    {
+      "datetime": "2026-11-30 22:00:00",
+      "predicted": 3669.87,
+      "actual": 2899.01,
+      "error": 770.86,
+      "error_percent": 26.59
+    },
+    {
+      "datetime": "2026-11-30 23:00:00",
+      "predicted": 3487.46,
+      "actual": 2125.46,
+      "error": 1362.0,
+      "error_percent": 64.08
+    },
+    {
+      "datetime": "2026-12-01 00:00:00",
+      "predicted": 3370.72,
+      "actual": 2500.01,
+      "error": 870.71,
+      "error_percent": 34.83
+    },
+    {
+      "datetime": "2026-12-01 01:00:00",
+      "predicted": 3302.95,
+      "actual": 2449.99,
+      "error": 852.96,
+      "error_percent": 34.81
+    },
+    {
+      "datetime": "2026-12-01 02:00:00",
+      "predicted": 3234.81,
+      "actual": 2050.0,
+      "error": 1184.81,
+      "error_percent": 57.8
+    },
+    {
+      "datetime": "2026-12-01 03:00:00",
+      "predicted": 3144.4,
+      "actual": 2400.01,
+      "error": 744.39,
+      "error_percent": 31.02
+    },
+    {
+      "datetime": "2026-12-01 04:00:00",
+      "predicted": 3066.43,
+      "actual": 1903.07,
+      "error": 1163.36,
+      "error_percent": 61.13
+    },
+    {
+      "datetime": "2026-12-01 05:00:00",
+      "predicted": 3059.9,
+      "actual": 2400.01,
+      "error": 659.89,
+      "error_percent": 27.5
+    },
+    {
+      "datetime": "2026-12-01 06:00:00",
+      "predicted": 3143.24,
+      "actual": 2472.19,
+      "error": 671.05,
+      "error_percent": 27.14
+    },
+    {
+      "datetime": "2026-12-01 07:00:00",
+      "predicted": 3259.4,
+      "actual": 2925.01,
+      "error": 334.39,
+      "error_percent": 11.43
+    },
+    {
+      "datetime": "2026-12-01 08:00:00",
+      "predicted": 3308.36,
+      "actual": 3244.83,
+      "error": 63.53,
+      "error_percent": 1.96
+    },
+    {
+      "datetime": "2026-12-01 09:00:00",
+      "predicted": 3223.0,
+      "actual": 3744.99,
+      "error": 521.99,
+      "error_percent": 13.94
+    },
+    {
+      "datetime": "2026-12-01 10:00:00",
+      "predicted": 3023.9,
+      "actual": 3694.0,
+      "error": 670.1,
+      "error_percent": 18.14
+    },
+    {
+      "datetime": "2026-12-01 11:00:00",
+      "predicted": 2807.43,
+      "actual": 3875.01,
+      "error": 1067.58,
+      "error_percent": 27.55
+    },
+    {
+      "datetime": "2026-12-01 12:00:00",
+      "predicted": 2680.0,
+      "actual": 3401.91,
+      "error": 721.91,
+      "error_percent": 21.22
+    },
+    {
+      "datetime": "2026-12-01 13:00:00",
+      "predicted": 2695.22,
+      "actual": 3688.19,
+      "error": 992.97,
+      "error_percent": 26.92
+    },
+    {
+      "datetime": "2026-12-01 14:00:00",
+      "predicted": 2840.27,
+      "actual": 3540.78,
+      "error": 700.51,
+      "error_percent": 19.78
+    },
+    {
+      "datetime": "2026-12-01 15:00:00",
+      "predicted": 3068.45,
+      "actual": 3479.47,
+      "error": 411.02,
+      "error_percent": 11.81
+    },
+    {
+      "datetime": "2026-12-01 16:00:00",
+      "predicted": 3335.78,
+      "actual": 3600.01,
+      "error": 264.23,
+      "error_percent": 7.34
+    },
+    {
+      "datetime": "2026-12-01 17:00:00",
+      "predicted": 3607.17,
+      "actual": 4099.0,
+      "error": 491.83,
       "error_percent": 12.0
     },
     {
-      "datetime": "2026-11-23 19:00:00",
-      "predicted": 3960.48,
-      "actual": 2467.02,
-      "error": 1493.46,
-      "error_percent": 60.54
+      "datetime": "2026-12-01 18:00:00",
+      "predicted": 3839.04,
+      "actual": 3623.16,
+      "error": 215.88,
+      "error_percent": 5.96
     },
     {
-      "datetime": "2026-11-23 20:00:00",
-      "predicted": 3969.0,
-      "actual": 2872.99,
-      "error": 1096.01,
+      "datetime": "2026-12-01 19:00:00",
+      "predicted": 3973.75,
+      "actual": 2876.37,
+      "error": 1097.38,
       "error_percent": 38.15
     },
     {
-      "datetime": "2026-11-23 21:00:00",
-      "predicted": 3839.38,
-      "actual": 3295.01,
-      "error": 544.37,
-      "error_percent": 16.52
-    },
-    {
-      "datetime": "2026-11-23 22:00:00",
-      "predicted": 3638.71,
-      "actual": 2500.0,
-      "error": 1138.71,
-      "error_percent": 45.55
-    },
-    {
-      "datetime": "2026-11-23 23:00:00",
-      "predicted": 3455.1,
-      "actual": 1512.63,
-      "error": 1942.47,
-      "error_percent": 128.42
-    },
-    {
-      "datetime": "2026-11-24 00:00:00",
-      "predicted": 3337.72,
-      "actual": 1700.0,
-      "error": 1637.72,
-      "error_percent": 96.34
-    },
-    {
-      "datetime": "2026-11-24 01:00:00",
-      "predicted": 3270.26,
-      "actual": 2000.0,
-      "error": 1270.26,
-      "error_percent": 63.51
-    },
-    {
-      "datetime": "2026-11-24 02:00:00",
-      "predicted": 3202.94,
-      "actual": 2215.99,
-      "error": 986.95,
-      "error_percent": 44.54
-    },
-    {
-      "datetime": "2026-11-24 03:00:00",
-      "predicted": 3112.88,
-      "actual": 2000.01,
-      "error": 1112.87,
-      "error_percent": 55.64
-    },
-    {
-      "datetime": "2026-11-24 04:00:00",
-      "predicted": 3034.04,
-      "actual": 2000.01,
-      "error": 1034.03,
-      "error_percent": 51.7
-    },
-    {
-      "datetime": "2026-11-24 05:00:00",
-      "predicted": 3025.35,
-      "actual": 2216.0,
-      "error": 809.35,
-      "error_percent": 36.52
-    },
-    {
-      "datetime": "2026-11-24 06:00:00",
-      "predicted": 3105.94,
-      "actual": 2530.9,
-      "error": 575.04,
-      "error_percent": 22.72
-    },
-    {
-      "datetime": "2026-11-24 07:00:00",
-      "predicted": 3219.71,
+      "datetime": "2026-12-01 20:00:00",
+      "predicted": 3966.41,
       "actual": 3000.0,
-      "error": 219.71,
-      "error_percent": 7.32
+      "error": 966.41,
+      "error_percent": 32.21
     },
     {
-      "datetime": "2026-11-24 08:00:00",
-      "predicted": 3267.35,
-      "actual": 3500.0,
-      "error": 232.65,
-      "error_percent": 6.65
+      "datetime": "2026-12-01 21:00:00",
+      "predicted": 3823.84,
+      "actual": 3341.68,
+      "error": 482.16,
+      "error_percent": 14.43
     },
     {
-      "datetime": "2026-11-24 09:00:00",
-      "predicted": 3181.85,
-      "actual": 3393.0,
-      "error": 211.15,
-      "error_percent": 6.22
+      "datetime": "2026-12-01 22:00:00",
+      "predicted": 3613.26,
+      "actual": 2998.96,
+      "error": 614.3,
+      "error_percent": 20.48
     },
     {
-      "datetime": "2026-11-24 10:00:00",
-      "predicted": 2983.4,
-      "actual": 2800.0,
-      "error": 183.4,
-      "error_percent": 6.55
+      "datetime": "2026-12-01 23:00:00",
+      "predicted": 3422.09,
+      "actual": 2449.99,
+      "error": 972.1,
+      "error_percent": 39.68
     },
     {
-      "datetime": "2026-11-24 11:00:00",
-      "predicted": 2767.63,
-      "actual": 3500.01,
-      "error": 732.38,
-      "error_percent": 20.92
+      "datetime": "2026-12-02 00:00:00",
+      "predicted": 3298.57,
+      "actual": 2446.05,
+      "error": 852.52,
+      "error_percent": 34.85
     },
     {
-      "datetime": "2026-11-24 12:00:00",
-      "predicted": 2640.28,
-      "actual": 3028.44,
-      "error": 388.16,
-      "error_percent": 12.82
+      "datetime": "2026-12-02 01:00:00",
+      "predicted": 3225.96,
+      "actual": 2333.0,
+      "error": 892.96,
+      "error_percent": 38.28
     },
     {
-      "datetime": "2026-11-24 13:00:00",
-      "predicted": 2654.48,
-      "actual": 3650.0,
-      "error": 995.52,
-      "error_percent": 27.27
+      "datetime": "2026-12-02 02:00:00",
+      "predicted": 3154.89,
+      "actual": 2100.01,
+      "error": 1054.88,
+      "error_percent": 50.23
     },
     {
-      "datetime": "2026-11-24 14:00:00",
-      "predicted": 2797.45,
-      "actual": 3599.99,
-      "error": 802.54,
-      "error_percent": 22.29
-    },
-    {
-      "datetime": "2026-11-24 15:00:00",
-      "predicted": 3023.06,
-      "actual": 3000.01,
-      "error": 23.05,
-      "error_percent": 0.77
-    },
-    {
-      "datetime": "2026-11-24 16:00:00",
-      "predicted": 3288.3,
-      "actual": 3999.99,
-      "error": 711.69,
-      "error_percent": 17.79
-    },
-    {
-      "datetime": "2026-11-24 17:00:00",
-      "predicted": 3558.91,
-      "actual": 4500.0,
-      "error": 941.09,
-      "error_percent": 20.91
-    },
-    {
-      "datetime": "2026-11-24 18:00:00",
-      "predicted": 3791.58,
-      "actual": 4500.0,
-      "error": 708.42,
-      "error_percent": 15.74
-    },
-    {
-      "datetime": "2026-11-24 19:00:00",
-      "predicted": 3928.07,
-      "actual": 3750.01,
-      "error": 178.06,
-      "error_percent": 4.75
-    },
-    {
-      "datetime": "2026-11-24 20:00:00",
-      "predicted": 3922.41,
-      "actual": 3502.0,
-      "error": 420.41,
-      "error_percent": 12.0
-    },
-    {
-      "datetime": "2026-11-24 21:00:00",
-      "predicted": 3780.58,
-      "actual": 3730.0,
-      "error": 50.58,
-      "error_percent": 1.36
-    },
-    {
-      "datetime": "2026-11-24 22:00:00",
-      "predicted": 3569.68,
-      "actual": 3524.34,
-      "error": 45.34,
-      "error_percent": 1.29
-    },
-    {
-      "datetime": "2026-11-24 23:00:00",
-      "predicted": 3377.85,
-      "actual": 3044.01,
-      "error": 333.84,
-      "error_percent": 10.97
-    },
-    {
-      "datetime": "2026-11-25 00:00:00",
-      "predicted": 3254.24,
-      "actual": 3492.0,
-      "error": 237.76,
-      "error_percent": 6.81
-    },
-    {
-      "datetime": "2026-11-25 01:00:00",
-      "predicted": 3182.53,
-      "actual": 3147.47,
-      "error": 35.06,
-      "error_percent": 1.11
-    },
-    {
-      "datetime": "2026-11-25 02:00:00",
-      "predicted": 3112.86,
-      "actual": 2700.01,
-      "error": 412.85,
-      "error_percent": 15.29
-    },
-    {
-      "datetime": "2026-11-25 03:00:00",
-      "predicted": 3022.31,
-      "actual": 2700.01,
-      "error": 322.3,
-      "error_percent": 11.94
-    },
-    {
-      "datetime": "2026-11-25 04:00:00",
-      "predicted": 2944.7,
-      "actual": 2492.07,
-      "error": 452.63,
-      "error_percent": 18.16
-    },
-    {
-      "datetime": "2026-11-25 05:00:00",
-      "predicted": 2938.9,
-      "actual": 2565.13,
-      "error": 373.77,
-      "error_percent": 14.57
-    },
-    {
-      "datetime": "2026-11-25 06:00:00",
-      "predicted": 3023.89,
-      "actual": 3400.0,
-      "error": 376.11,
-      "error_percent": 11.06
-    },
-    {
-      "datetime": "2026-11-25 07:00:00",
-      "predicted": 3143.42,
-      "actual": 3602.01,
-      "error": 458.59,
-      "error_percent": 12.73
-    },
-    {
-      "datetime": "2026-11-25 08:00:00",
-      "predicted": 3198.04,
-      "actual": 4500.0,
-      "error": 1301.96,
-      "error_percent": 28.93
-    },
-    {
-      "datetime": "2026-11-25 09:00:00",
-      "predicted": 3120.58,
-      "actual": 3849.99,
-      "error": 729.41,
-      "error_percent": 18.95
-    },
-    {
-      "datetime": "2026-11-25 10:00:00",
-      "predicted": 2931.04,
-      "actual": 2750.0,
-      "error": 181.04,
-      "error_percent": 6.58
-    },
-    {
-      "datetime": "2026-11-25 11:00:00",
-      "predicted": 2724.9,
-      "actual": 2492.08,
-      "error": 232.82,
-      "error_percent": 9.34
-    },
-    {
-      "datetime": "2026-11-25 12:00:00",
-      "predicted": 2607.69,
-      "actual": 500.0,
-      "error": 2107.69,
-      "error_percent": 421.54
-    },
-    {
-      "datetime": "2026-11-25 13:00:00",
-      "predicted": 2632.38,
-      "actual": 999.99,
-      "error": 1632.39,
-      "error_percent": 163.24
-    },
-    {
-      "datetime": "2026-11-25 14:00:00",
-      "predicted": 2786.0,
-      "actual": 2000.0,
-      "error": 786.0,
-      "error_percent": 39.3
-    },
-    {
-      "datetime": "2026-11-25 15:00:00",
-      "predicted": 3022.26,
-      "actual": 3325.0,
-      "error": 302.74,
-      "error_percent": 9.1
-    },
-    {
-      "datetime": "2026-11-25 16:00:00",
-      "predicted": 3297.96,
-      "actual": 3550.0,
-      "error": 252.04,
-      "error_percent": 7.1
-    },
-    {
-      "datetime": "2026-11-25 17:00:00",
-      "predicted": 3578.7,
-      "actual": 4500.0,
-      "error": 921.3,
-      "error_percent": 20.47
-    },
-    {
-      "datetime": "2026-11-25 18:00:00",
-      "predicted": 3821.01,
-      "actual": 4500.0,
-      "error": 678.99,
-      "error_percent": 15.09
-    },
-    {
-      "datetime": "2026-11-25 19:00:00",
-      "predicted": 3966.51,
-      "actual": 4499.01,
-      "error": 532.5,
-      "error_percent": 11.84
-    },
-    {
-      "datetime": "2026-11-25 20:00:00",
-      "predicted": 3969.12,
-      "actual": 3797.01,
-      "error": 172.11,
-      "error_percent": 4.53
-    },
-    {
-      "datetime": "2026-11-25 21:00:00",
-      "predicted": 3834.68,
-      "actual": 3737.99,
-      "error": 96.69,
-      "error_percent": 2.59
-    },
-    {
-      "datetime": "2026-11-25 22:00:00",
-      "predicted": 3630.22,
-      "actual": 3392.01,
-      "error": 238.21,
-      "error_percent": 7.02
-    },
-    {
-      "datetime": "2026-11-25 23:00:00",
-      "predicted": 3443.78,
-      "actual": 3300.0,
-      "error": 143.78,
-      "error_percent": 4.36
-    },
-    {
-      "datetime": "2026-11-26 00:00:00",
-      "predicted": 3324.49,
-      "actual": 3740.0,
-      "error": 415.51,
-      "error_percent": 11.11
-    },
-    {
-      "datetime": "2026-11-26 01:00:00",
-      "predicted": 3255.93,
-      "actual": 3250.0,
-      "error": 5.93,
-      "error_percent": 0.18
-    },
-    {
-      "datetime": "2026-11-26 02:00:00",
-      "predicted": 3188.26,
-      "actual": 2522.13,
-      "error": 666.13,
-      "error_percent": 26.41
-    },
-    {
-      "datetime": "2026-11-26 03:00:00",
-      "predicted": 3098.54,
-      "actual": 2749.98,
-      "error": 348.56,
-      "error_percent": 12.67
-    },
-    {
-      "datetime": "2026-11-26 04:00:00",
-      "predicted": 3020.6,
-      "actual": 2874.99,
-      "error": 145.61,
-      "error_percent": 5.06
-    },
-    {
-      "datetime": "2026-11-26 05:00:00",
-      "predicted": 3013.34,
-      "actual": 2750.0,
-      "error": 263.34,
-      "error_percent": 9.58
-    },
-    {
-      "datetime": "2026-11-26 06:00:00",
-      "predicted": 3095.78,
-      "actual": 3489.91,
-      "error": 394.13,
-      "error_percent": 11.29
-    },
-    {
-      "datetime": "2026-11-26 07:00:00",
-      "predicted": 3211.74,
-      "actual": 3387.01,
-      "error": 175.27,
-      "error_percent": 5.17
-    },
-    {
-      "datetime": "2026-11-26 08:00:00",
-      "predicted": 3261.84,
-      "actual": 4500.0,
-      "error": 1238.16,
-      "error_percent": 27.51
-    },
-    {
-      "datetime": "2026-11-26 09:00:00",
-      "predicted": 3178.99,
-      "actual": 4000.0,
-      "error": 821.01,
-      "error_percent": 20.53
-    },
-    {
-      "datetime": "2026-11-26 10:00:00",
-      "predicted": 2983.3,
-      "actual": 2492.07,
-      "error": 491.23,
-      "error_percent": 19.71
-    },
-    {
-      "datetime": "2026-11-26 11:00:00",
-      "predicted": 2770.35,
-      "actual": 3147.47,
-      "error": 377.12,
-      "error_percent": 11.98
-    },
-    {
-      "datetime": "2026-11-26 12:00:00",
-      "predicted": 2645.79,
-      "actual": 2250.0,
-      "error": 395.79,
-      "error_percent": 17.59
-    },
-    {
-      "datetime": "2026-11-26 13:00:00",
-      "predicted": 2662.71,
-      "actual": 3147.48,
-      "error": 484.77,
-      "error_percent": 15.4
-    },
-    {
-      "datetime": "2026-11-26 14:00:00",
-      "predicted": 2808.25,
-      "actual": 3323.1,
-      "error": 514.85,
-      "error_percent": 15.49
-    },
-    {
-      "datetime": "2026-11-26 15:00:00",
-      "predicted": 3036.28,
-      "actual": 3100.01,
-      "error": 63.73,
-      "error_percent": 2.06
-    },
-    {
-      "datetime": "2026-11-26 16:00:00",
-      "predicted": 3303.7,
-      "actual": 3660.01,
-      "error": 356.31,
-      "error_percent": 9.74
-    },
-    {
-      "datetime": "2026-11-26 17:00:00",
-      "predicted": 3576.24,
-      "actual": 4500.0,
-      "error": 923.76,
-      "error_percent": 20.53
-    },
-    {
-      "datetime": "2026-11-26 18:00:00",
-      "predicted": 3810.56,
-      "actual": 4500.0,
-      "error": 689.44,
-      "error_percent": 15.32
-    },
-    {
-      "datetime": "2026-11-26 19:00:00",
-      "predicted": 3948.38,
-      "actual": 3599.99,
-      "error": 348.39,
-      "error_percent": 9.68
-    },
-    {
-      "datetime": "2026-11-26 20:00:00",
-      "predicted": 3943.74,
-      "actual": 3100.0,
-      "error": 843.74,
-      "error_percent": 27.22
-    },
-    {
-      "datetime": "2026-11-26 21:00:00",
-      "predicted": 3802.56,
-      "actual": 3499.9,
-      "error": 302.66,
-      "error_percent": 8.65
-    },
-    {
-      "datetime": "2026-11-26 22:00:00",
-      "predicted": 3591.97,
-      "actual": 3375.03,
-      "error": 216.94,
-      "error_percent": 6.43
-    },
-    {
-      "datetime": "2026-11-26 23:00:00",
-      "predicted": 3400.09,
-      "actual": 2999.99,
-      "error": 400.1,
-      "error_percent": 13.34
-    },
-    {
-      "datetime": "2026-11-27 00:00:00",
-      "predicted": 3276.08,
-      "actual": 2999.98,
-      "error": 276.1,
-      "error_percent": 9.2
-    },
-    {
-      "datetime": "2026-11-27 01:00:00",
-      "predicted": 3203.61,
-      "actual": 2400.01,
-      "error": 803.6,
-      "error_percent": 33.48
-    },
-    {
-      "datetime": "2026-11-27 02:00:00",
-      "predicted": 3132.83,
-      "actual": 1500.0,
-      "error": 1632.83,
-      "error_percent": 108.86
-    },
-    {
-      "datetime": "2026-11-27 03:00:00",
-      "predicted": 3040.84,
-      "actual": 1349.01,
-      "error": 1691.83,
-      "error_percent": 125.41
-    },
-    {
-      "datetime": "2026-11-27 04:00:00",
-      "predicted": 2961.46,
-      "actual": 1700.74,
-      "error": 1260.72,
-      "error_percent": 74.13
-    },
-    {
-      "datetime": "2026-11-27 05:00:00",
-      "predicted": 2953.58,
-      "actual": 2484.05,
-      "error": 469.53,
-      "error_percent": 18.9
-    },
-    {
-      "datetime": "2026-11-27 06:00:00",
-      "predicted": 3036.17,
-      "actual": 2510.01,
-      "error": 526.16,
-      "error_percent": 20.96
-    },
-    {
-      "datetime": "2026-11-27 07:00:00",
-      "predicted": 3153.02,
-      "actual": 2500.0,
-      "error": 653.02,
-      "error_percent": 26.12
-    },
-    {
-      "datetime": "2026-11-27 08:00:00",
-      "predicted": 3204.68,
-      "actual": 4200.0,
-      "error": 995.32,
-      "error_percent": 23.7
-    },
-    {
-      "datetime": "2026-11-27 09:00:00",
-      "predicted": 3123.99,
-      "actual": 3400.0,
-      "error": 276.01,
-      "error_percent": 8.12
-    },
-    {
-      "datetime": "2026-11-27 10:00:00",
-      "predicted": 2930.97,
-      "actual": 2510.0,
-      "error": 420.97,
-      "error_percent": 16.77
-    },
-    {
-      "datetime": "2026-11-27 11:00:00",
-      "predicted": 2721.1,
-      "actual": 2789.06,
-      "error": 67.96,
-      "error_percent": 2.44
-    },
-    {
-      "datetime": "2026-11-27 12:00:00",
-      "predicted": 2599.92,
-      "actual": 2000.0,
-      "error": 599.92,
-      "error_percent": 30.0
-    },
-    {
-      "datetime": "2026-11-27 13:00:00",
-      "predicted": 2620.4,
-      "actual": 2484.05,
-      "error": 136.35,
-      "error_percent": 5.49
-    },
-    {
-      "datetime": "2026-11-27 14:00:00",
-      "predicted": 2769.56,
-      "actual": 3366.08,
-      "error": 596.52,
-      "error_percent": 17.72
-    },
-    {
-      "datetime": "2026-11-27 15:00:00",
-      "predicted": 3001.14,
-      "actual": 3425.66,
-      "error": 424.52,
-      "error_percent": 12.39
-    },
-    {
-      "datetime": "2026-11-27 16:00:00",
-      "predicted": 3271.91,
-      "actual": 3660.01,
-      "error": 388.1,
-      "error_percent": 10.6
-    },
-    {
-      "datetime": "2026-11-27 17:00:00",
-      "predicted": 3547.48,
-      "actual": 4500.0,
-      "error": 952.52,
-      "error_percent": 21.17
-    },
-    {
-      "datetime": "2026-11-27 18:00:00",
-      "predicted": 3784.35,
-      "actual": 4399.99,
-      "error": 615.64,
-      "error_percent": 13.99
-    },
-    {
-      "datetime": "2026-11-27 19:00:00",
-      "predicted": 3924.15,
-      "actual": 3711.14,
-      "error": 213.01,
-      "error_percent": 5.74
-    },
-    {
-      "datetime": "2026-11-27 20:00:00",
-      "predicted": 3920.77,
-      "actual": 3476.46,
-      "error": 444.31,
-      "error_percent": 12.78
-    },
-    {
-      "datetime": "2026-11-27 21:00:00",
-      "predicted": 3780.05,
-      "actual": 3502.01,
-      "error": 278.04,
-      "error_percent": 7.94
-    },
-    {
-      "datetime": "2026-11-27 22:00:00",
-      "predicted": 3568.99,
-      "actual": 3627.01,
-      "error": 58.02,
-      "error_percent": 1.6
-    },
-    {
-      "datetime": "2026-11-27 23:00:00",
-      "predicted": 3375.62,
-      "actual": 3300.01,
-      "error": 75.61,
-      "error_percent": 2.29
-    },
-    {
-      "datetime": "2026-11-28 00:00:00",
-      "predicted": 3249.05,
-      "actual": 3202.0,
-      "error": 47.05,
-      "error_percent": 1.47
-    },
-    {
-      "datetime": "2026-11-28 01:00:00",
-      "predicted": 3172.85,
-      "actual": 3191.0,
-      "error": 18.15,
-      "error_percent": 0.57
-    },
-    {
-      "datetime": "2026-11-28 02:00:00",
-      "predicted": 3097.16,
-      "actual": 2749.99,
-      "error": 347.17,
-      "error_percent": 12.62
-    },
-    {
-      "datetime": "2026-11-28 03:00:00",
-      "predicted": 2999.01,
-      "actual": 2492.08,
-      "error": 506.93,
-      "error_percent": 20.34
-    },
-    {
-      "datetime": "2026-11-28 04:00:00",
-      "predicted": 2912.24,
-      "actual": 2492.08,
-      "error": 420.16,
-      "error_percent": 16.86
-    },
-    {
-      "datetime": "2026-11-28 05:00:00",
-      "predicted": 2895.73,
-      "actual": 2492.08,
-      "error": 403.65,
-      "error_percent": 16.2
-    },
-    {
-      "datetime": "2026-11-28 06:00:00",
-      "predicted": 2968.5,
-      "actual": 2492.08,
-      "error": 476.42,
-      "error_percent": 19.12
-    },
-    {
-      "datetime": "2026-11-28 07:00:00",
-      "predicted": 3074.36,
-      "actual": 2981.01,
-      "error": 93.35,
-      "error_percent": 3.13
-    },
-    {
-      "datetime": "2026-11-28 08:00:00",
-      "predicted": 3113.93,
-      "actual": 3202.01,
-      "error": 88.08,
-      "error_percent": 2.75
-    },
-    {
-      "datetime": "2026-11-28 09:00:00",
-      "predicted": 3020.14,
-      "actual": 3147.47,
-      "error": 127.33,
-      "error_percent": 4.05
-    },
-    {
-      "datetime": "2026-11-28 10:00:00",
-      "predicted": 2813.11,
-      "actual": 3202.01,
-      "error": 388.9,
-      "error_percent": 12.15
-    },
-    {
-      "datetime": "2026-11-28 11:00:00",
-      "predicted": 2588.44,
-      "actual": 3202.01,
-      "error": 613.57,
-      "error_percent": 19.16
-    },
-    {
-      "datetime": "2026-11-28 12:00:00",
-      "predicted": 2451.81,
-      "actual": 2750.0,
-      "error": 298.19,
-      "error_percent": 10.84
-    },
-    {
-      "datetime": "2026-11-28 13:00:00",
-      "predicted": 2456.34,
-      "actual": 3202.01,
-      "error": 745.67,
-      "error_percent": 23.29
-    },
-    {
-      "datetime": "2026-11-28 14:00:00",
-      "predicted": 2589.23,
-      "actual": 3371.01,
-      "error": 781.78,
-      "error_percent": 23.19
-    },
-    {
-      "datetime": "2026-11-28 15:00:00",
-      "predicted": 2804.37,
-      "actual": 3202.0,
-      "error": 397.63,
-      "error_percent": 12.42
-    },
-    {
-      "datetime": "2026-11-28 16:00:00",
-      "predicted": 3058.73,
-      "actual": 3500.0,
-      "error": 441.27,
-      "error_percent": 12.61
-    },
-    {
-      "datetime": "2026-11-28 17:00:00",
-      "predicted": 3318.12,
-      "actual": 4186.0,
-      "error": 867.88,
-      "error_percent": 20.73
-    },
-    {
-      "datetime": "2026-11-28 18:00:00",
-      "predicted": 3539.25,
-      "actual": 4499.0,
-      "error": 959.75,
-      "error_percent": 21.33
-    },
-    {
-      "datetime": "2026-11-28 19:00:00",
-      "predicted": 3663.94,
-      "actual": 3692.99,
-      "error": 29.05,
-      "error_percent": 0.79
-    },
-    {
-      "datetime": "2026-11-28 20:00:00",
-      "predicted": 3646.29,
-      "actual": 3570.0,
-      "error": 76.29,
-      "error_percent": 2.14
-    },
-    {
-      "datetime": "2026-11-28 21:00:00",
-      "predicted": 3492.34,
-      "actual": 3644.37,
-      "error": 152.03,
-      "error_percent": 4.17
-    },
-    {
-      "datetime": "2026-11-28 22:00:00",
-      "predicted": 3269.3,
-      "actual": 2996.0,
-      "error": 273.3,
-      "error_percent": 9.12
-    },
-    {
-      "datetime": "2026-11-28 23:00:00",
-      "predicted": 3065.4,
-      "actual": 2779.01,
-      "error": 286.39,
-      "error_percent": 10.31
-    },
-    {
-      "datetime": "2026-11-29 00:00:00",
-      "predicted": 2929.91,
-      "actual": 2999.99,
-      "error": 70.08,
-      "error_percent": 2.34
-    },
-    {
-      "datetime": "2026-11-29 01:00:00",
-      "predicted": 2846.6,
-      "actual": 2492.07,
-      "error": 354.53,
-      "error_percent": 14.23
-    },
-    {
-      "datetime": "2026-11-29 02:00:00",
-      "predicted": 2765.75,
-      "actual": 2400.01,
-      "error": 365.74,
-      "error_percent": 15.24
-    },
-    {
-      "datetime": "2026-11-29 03:00:00",
-      "predicted": 2664.56,
-      "actual": 2484.05,
-      "error": 180.51,
-      "error_percent": 7.27
-    },
-    {
-      "datetime": "2026-11-29 04:00:00",
-      "predicted": 2576.98,
-      "actual": 1699.99,
-      "error": 876.99,
-      "error_percent": 51.59
-    },
-    {
-      "datetime": "2026-11-29 05:00:00",
-      "predicted": 2561.99,
-      "actual": 1800.01,
-      "error": 761.98,
-      "error_percent": 42.33
-    },
-    {
-      "datetime": "2026-11-29 06:00:00",
-      "predicted": 2638.69,
-      "actual": 2492.08,
-      "error": 146.61,
-      "error_percent": 5.88
-    },
-    {
-      "datetime": "2026-11-29 07:00:00",
-      "predicted": 2750.98,
-      "actual": 2500.0,
-      "error": 250.98,
-      "error_percent": 10.04
-    },
-    {
-      "datetime": "2026-11-29 08:00:00",
-      "predicted": 2799.51,
-      "actual": 2215.0,
-      "error": 584.51,
-      "error_percent": 26.39
-    },
-    {
-      "datetime": "2026-11-29 09:00:00",
-      "predicted": 2717.22,
-      "actual": 900.01,
-      "error": 1817.21,
-      "error_percent": 201.91
-    },
-    {
-      "datetime": "2026-11-29 10:00:00",
-      "predicted": 1821.02,
-      "actual": 310.01,
-      "error": 1511.01,
-      "error_percent": 487.41
-    },
-    {
-      "datetime": "2026-11-29 11:00:00",
-      "predicted": 1612.87,
-      "actual": 252.01,
-      "error": 1360.86,
-      "error_percent": 540.0
-    },
-    {
-      "datetime": "2026-11-29 12:00:00",
-      "predicted": 1495.19,
-      "actual": 249.0,
-      "error": 1246.19,
-      "error_percent": 500.48
-    },
-    {
-      "datetime": "2026-11-29 13:00:00",
-      "predicted": 1521.02,
-      "actual": 310.0,
-      "error": 1211.02,
-      "error_percent": 390.65
-    },
-    {
-      "datetime": "2026-11-29 14:00:00",
-      "predicted": 1677.44,
-      "actual": 1079.08,
-      "error": 598.36,
-      "error_percent": 55.45
-    },
-    {
-      "datetime": "2026-11-29 15:00:00",
-      "predicted": 2621.41,
-      "actual": 2510.01,
-      "error": 111.4,
-      "error_percent": 4.44
-    },
-    {
-      "datetime": "2026-11-29 16:00:00",
-      "predicted": 2903.34,
-      "actual": 2749.0,
-      "error": 154.34,
-      "error_percent": 5.61
-    },
-    {
-      "datetime": "2026-11-29 17:00:00",
-      "predicted": 3192.05,
-      "actual": 2749.98,
-      "error": 442.07,
-      "error_percent": 16.08
-    },
-    {
-      "datetime": "2026-11-29 18:00:00",
-      "predicted": 3444.06,
-      "actual": 3688.01,
-      "error": 243.95,
-      "error_percent": 6.61
-    },
-    {
-      "datetime": "2026-11-29 19:00:00",
-      "predicted": 3600.97,
-      "actual": 3023.61,
-      "error": 577.36,
-      "error_percent": 19.1
-    },
-    {
-      "datetime": "2026-11-29 20:00:00",
-      "predicted": 3616.64,
-      "actual": 2492.07,
-      "error": 1124.57,
-      "error_percent": 45.13
-    },
-    {
-      "datetime": "2026-11-29 21:00:00",
-      "predicted": 3496.87,
-      "actual": 2750.0,
-      "error": 746.87,
-      "error_percent": 27.16
-    },
-    {
-      "datetime": "2026-11-29 22:00:00",
-      "predicted": 3308.61,
-      "actual": 2484.04,
-      "error": 824.57,
+      "datetime": "2026-12-02 03:00:00",
+      "predicted": 3063.38,
+      "actual": 2300.0,
+      "error": 763.38,
       "error_percent": 33.19
     },
     {
-      "datetime": "2026-11-29 23:00:00",
-      "predicted": 3139.82,
-      "actual": 930.0,
-      "error": 2209.82,
-      "error_percent": 237.61
+      "datetime": "2026-12-02 04:00:00",
+      "predicted": 2986.05,
+      "actual": 1831.08,
+      "error": 1154.97,
+      "error_percent": 63.08
+    },
+    {
+      "datetime": "2026-12-02 05:00:00",
+      "predicted": 2981.81,
+      "actual": 2250.07,
+      "error": 731.74,
+      "error_percent": 32.52
+    },
+    {
+      "datetime": "2026-12-02 06:00:00",
+      "predicted": 3068.97,
+      "actual": 2672.25,
+      "error": 396.72,
+      "error_percent": 14.85
+    },
+    {
+      "datetime": "2026-12-02 07:00:00",
+      "predicted": 3190.32,
+      "actual": 3198.9,
+      "error": 8.58,
+      "error_percent": 0.27
+    },
+    {
+      "datetime": "2026-12-02 08:00:00",
+      "predicted": 3245.71,
+      "actual": 2966.99,
+      "error": 278.72,
+      "error_percent": 9.39
+    },
+    {
+      "datetime": "2026-12-02 09:00:00",
+      "predicted": 3167.85,
+      "actual": 3750.24,
+      "error": 582.39,
+      "error_percent": 15.53
+    },
+    {
+      "datetime": "2026-12-02 10:00:00",
+      "predicted": 2977.17,
+      "actual": 3657.01,
+      "error": 679.84,
+      "error_percent": 18.59
+    },
+    {
+      "datetime": "2026-12-02 11:00:00",
+      "predicted": 2769.85,
+      "actual": 3677.01,
+      "error": 907.16,
+      "error_percent": 24.67
+    },
+    {
+      "datetime": "2026-12-02 12:00:00",
+      "predicted": 2652.14,
+      "actual": 3147.48,
+      "error": 495.34,
+      "error_percent": 15.74
+    },
+    {
+      "datetime": "2026-12-02 13:00:00",
+      "predicted": 2677.45,
+      "actual": 3657.0,
+      "error": 979.55,
+      "error_percent": 26.79
+    },
+    {
+      "datetime": "2026-12-02 14:00:00",
+      "predicted": 2832.79,
+      "actual": 3588.78,
+      "error": 755.99,
+      "error_percent": 21.07
+    },
+    {
+      "datetime": "2026-12-02 15:00:00",
+      "predicted": 3071.3,
+      "actual": 3450.0,
+      "error": 378.7,
+      "error_percent": 10.98
+    },
+    {
+      "datetime": "2026-12-02 16:00:00",
+      "predicted": 3348.81,
+      "actual": 3921.99,
+      "error": 573.18,
+      "error_percent": 14.61
+    },
+    {
+      "datetime": "2026-12-02 17:00:00",
+      "predicted": 3630.09,
+      "actual": 4298.83,
+      "error": 668.74,
+      "error_percent": 15.56
+    },
+    {
+      "datetime": "2026-12-02 18:00:00",
+      "predicted": 3871.4,
+      "actual": 3998.0,
+      "error": 126.6,
+      "error_percent": 3.17
+    },
+    {
+      "datetime": "2026-12-02 19:00:00",
+      "predicted": 4014.95,
+      "actual": 3729.53,
+      "error": 285.42,
+      "error_percent": 7.65
+    },
+    {
+      "datetime": "2026-12-02 20:00:00",
+      "predicted": 4015.75,
+      "actual": 3100.41,
+      "error": 915.34,
+      "error_percent": 29.52
+    },
+    {
+      "datetime": "2026-12-02 21:00:00",
+      "predicted": 3880.49,
+      "actual": 3005.01,
+      "error": 875.48,
+      "error_percent": 29.13
+    },
+    {
+      "datetime": "2026-12-02 22:00:00",
+      "predicted": 3676.28,
+      "actual": 3000.0,
+      "error": 676.28,
+      "error_percent": 22.54
+    },
+    {
+      "datetime": "2026-12-02 23:00:00",
+      "predicted": 3490.48,
+      "actual": 2749.99,
+      "error": 740.49,
+      "error_percent": 26.93
+    },
+    {
+      "datetime": "2026-12-03 00:00:00",
+      "predicted": 3371.26,
+      "actual": 3099.99,
+      "error": 271.27,
+      "error_percent": 8.75
+    },
+    {
+      "datetime": "2026-12-03 01:00:00",
+      "predicted": 3301.85,
+      "actual": 2450.0,
+      "error": 851.85,
+      "error_percent": 34.77
+    },
+    {
+      "datetime": "2026-12-03 02:00:00",
+      "predicted": 3232.82,
+      "actual": 2449.99,
+      "error": 782.83,
+      "error_percent": 31.95
+    },
+    {
+      "datetime": "2026-12-03 03:00:00",
+      "predicted": 3142.2,
+      "actual": 2378.64,
+      "error": 763.56,
+      "error_percent": 32.1
+    },
+    {
+      "datetime": "2026-12-03 04:00:00",
+      "predicted": 3064.62,
+      "actual": 1705.8,
+      "error": 1358.82,
+      "error_percent": 79.66
+    },
+    {
+      "datetime": "2026-12-03 05:00:00",
+      "predicted": 3059.01,
+      "actual": 2273.4,
+      "error": 785.61,
+      "error_percent": 34.56
+    },
+    {
+      "datetime": "2026-12-03 06:00:00",
+      "predicted": 3143.72,
+      "actual": 2750.0,
+      "error": 393.72,
+      "error_percent": 14.32
+    },
+    {
+      "datetime": "2026-12-03 07:00:00",
+      "predicted": 3261.59,
+      "actual": 2750.01,
+      "error": 511.58,
+      "error_percent": 18.6
+    },
+    {
+      "datetime": "2026-12-03 08:00:00",
+      "predicted": 3312.56,
+      "actual": 3433.43,
+      "error": 120.87,
+      "error_percent": 3.52
+    },
+    {
+      "datetime": "2026-12-03 09:00:00",
+      "predicted": 3229.41,
+      "actual": 3990.01,
+      "error": 760.6,
+      "error_percent": 19.06
+    },
+    {
+      "datetime": "2026-12-03 10:00:00",
+      "predicted": 3032.66,
+      "actual": 3565.53,
+      "error": 532.87,
+      "error_percent": 14.95
+    },
+    {
+      "datetime": "2026-12-03 11:00:00",
+      "predicted": 2818.6,
+      "actual": 3750.01,
+      "error": 931.41,
+      "error_percent": 24.84
+    },
+    {
+      "datetime": "2026-12-03 12:00:00",
+      "predicted": 2693.61,
+      "actual": 3100.36,
+      "error": 406.75,
+      "error_percent": 13.12
+    },
+    {
+      "datetime": "2026-12-03 13:00:00",
+      "predicted": 2711.19,
+      "actual": 3323.69,
+      "error": 612.5,
+      "error_percent": 18.43
+    },
+    {
+      "datetime": "2026-12-03 14:00:00",
+      "predicted": 2858.5,
+      "actual": 3457.0,
+      "error": 598.5,
+      "error_percent": 17.31
+    },
+    {
+      "datetime": "2026-12-03 15:00:00",
+      "predicted": 3088.78,
+      "actual": 3480.01,
+      "error": 391.23,
+      "error_percent": 11.24
+    },
+    {
+      "datetime": "2026-12-03 16:00:00",
+      "predicted": 3358.02,
+      "actual": 3821.31,
+      "error": 463.29,
+      "error_percent": 12.12
+    },
+    {
+      "datetime": "2026-12-03 17:00:00",
+      "predicted": 3631.07,
+      "actual": 4200.01,
+      "error": 568.94,
+      "error_percent": 13.55
+    },
+    {
+      "datetime": "2026-12-03 18:00:00",
+      "predicted": 3864.34,
+      "actual": 3699.99,
+      "error": 164.35,
+      "error_percent": 4.44
+    },
+    {
+      "datetime": "2026-12-03 19:00:00",
+      "predicted": 4000.16,
+      "actual": 3100.0,
+      "error": 900.16,
+      "error_percent": 29.04
+    },
+    {
+      "datetime": "2026-12-03 20:00:00",
+      "predicted": 3993.61,
+      "actual": 3312.71,
+      "error": 680.9,
+      "error_percent": 20.55
+    },
+    {
+      "datetime": "2026-12-03 21:00:00",
+      "predicted": 3851.51,
+      "actual": 3547.47,
+      "error": 304.04,
+      "error_percent": 8.57
+    },
+    {
+      "datetime": "2026-12-03 22:00:00",
+      "predicted": 3641.06,
+      "actual": 3199.48,
+      "error": 441.58,
+      "error_percent": 13.8
+    },
+    {
+      "datetime": "2026-12-03 23:00:00",
+      "predicted": 3449.68,
+      "actual": 2749.99,
+      "error": 699.69,
+      "error_percent": 25.44
+    },
+    {
+      "datetime": "2026-12-04 00:00:00",
+      "predicted": 3325.6,
+      "actual": 3097.45,
+      "error": 228.15,
+      "error_percent": 7.37
+    },
+    {
+      "datetime": "2026-12-04 01:00:00",
+      "predicted": 3252.1,
+      "actual": 2749.99,
+      "error": 502.11,
+      "error_percent": 18.26
+    },
+    {
+      "datetime": "2026-12-04 02:00:00",
+      "predicted": 3179.8,
+      "actual": 2449.99,
+      "error": 729.81,
+      "error_percent": 29.79
+    },
+    {
+      "datetime": "2026-12-04 03:00:00",
+      "predicted": 3086.74,
+      "actual": 2446.04,
+      "error": 640.7,
+      "error_percent": 26.19
+    },
+    {
+      "datetime": "2026-12-04 04:00:00",
+      "predicted": 3007.54,
+      "actual": 1633.41,
+      "error": 1374.13,
+      "error_percent": 84.13
+    },
+    {
+      "datetime": "2026-12-04 05:00:00",
+      "predicted": 3001.13,
+      "actual": 2300.01,
+      "error": 701.12,
+      "error_percent": 30.48
+    },
+    {
+      "datetime": "2026-12-04 06:00:00",
+      "predicted": 3085.81,
+      "actual": 3000.0,
+      "error": 85.81,
+      "error_percent": 2.86
+    },
+    {
+      "datetime": "2026-12-04 07:00:00",
+      "predicted": 3204.41,
+      "actual": 3260.8,
+      "error": 56.39,
+      "error_percent": 1.73
+    },
+    {
+      "datetime": "2026-12-04 08:00:00",
+      "predicted": 3256.78,
+      "actual": 3947.48,
+      "error": 690.7,
+      "error_percent": 17.5
+    },
+    {
+      "datetime": "2026-12-04 09:00:00",
+      "predicted": 3175.64,
+      "actual": 4000.0,
+      "error": 824.36,
+      "error_percent": 20.61
+    },
+    {
+      "datetime": "2026-12-04 10:00:00",
+      "predicted": 2981.43,
+      "actual": 3252.0,
+      "error": 270.57,
+      "error_percent": 8.32
+    },
+    {
+      "datetime": "2026-12-04 11:00:00",
+      "predicted": 2770.34,
+      "actual": 3000.01,
+      "error": 229.67,
+      "error_percent": 7.66
+    },
+    {
+      "datetime": "2026-12-04 12:00:00",
+      "predicted": 2648.63,
+      "actual": 2465.1,
+      "error": 183.53,
+      "error_percent": 7.44
+    },
+    {
+      "datetime": "2026-12-04 13:00:00",
+      "predicted": 2669.7,
+      "actual": 2449.99,
+      "error": 219.71,
+      "error_percent": 8.97
+    },
+    {
+      "datetime": "2026-12-04 14:00:00",
+      "predicted": 2820.57,
+      "actual": 2700.0,
+      "error": 120.57,
+      "error_percent": 4.47
+    },
+    {
+      "datetime": "2026-12-04 15:00:00",
+      "predicted": 3054.39,
+      "actual": 3295.01,
+      "error": 240.62,
+      "error_percent": 7.3
+    },
+    {
+      "datetime": "2026-12-04 16:00:00",
+      "predicted": 3326.97,
+      "actual": 3798.92,
+      "error": 471.95,
+      "error_percent": 12.42
+    },
+    {
+      "datetime": "2026-12-04 17:00:00",
+      "predicted": 3603.07,
+      "actual": 4500.0,
+      "error": 896.93,
+      "error_percent": 19.93
+    },
+    {
+      "datetime": "2026-12-04 18:00:00",
+      "predicted": 3838.96,
+      "actual": 3992.06,
+      "error": 153.1,
+      "error_percent": 3.84
+    },
+    {
+      "datetime": "2026-12-04 19:00:00",
+      "predicted": 3976.82,
+      "actual": 3722.23,
+      "error": 254.59,
+      "error_percent": 6.84
+    },
+    {
+      "datetime": "2026-12-04 20:00:00",
+      "predicted": 3971.65,
+      "actual": 3433.97,
+      "error": 537.68,
+      "error_percent": 15.66
+    },
+    {
+      "datetime": "2026-12-04 21:00:00",
+      "predicted": 3830.13,
+      "actual": 3433.98,
+      "error": 396.15,
+      "error_percent": 11.54
+    },
+    {
+      "datetime": "2026-12-04 22:00:00",
+      "predicted": 3619.37,
+      "actual": 3000.0,
+      "error": 619.37,
+      "error_percent": 20.65
+    },
+    {
+      "datetime": "2026-12-04 23:00:00",
+      "predicted": 3426.67,
+      "actual": 2999.99,
+      "error": 426.68,
+      "error_percent": 14.22
+    },
+    {
+      "datetime": "2026-12-05 00:00:00",
+      "predicted": 3300.22,
+      "actual": 3100.0,
+      "error": 200.22,
+      "error_percent": 6.46
+    },
+    {
+      "datetime": "2026-12-05 01:00:00",
+      "predicted": 3223.2,
+      "actual": 3064.68,
+      "error": 158.52,
+      "error_percent": 5.17
+    },
+    {
+      "datetime": "2026-12-05 02:00:00",
+      "predicted": 3146.19,
+      "actual": 2450.0,
+      "error": 696.19,
+      "error_percent": 28.42
+    },
+    {
+      "datetime": "2026-12-05 03:00:00",
+      "predicted": 3047.2,
+      "actual": 2449.99,
+      "error": 597.21,
+      "error_percent": 24.38
+    },
+    {
+      "datetime": "2026-12-05 04:00:00",
+      "predicted": 2960.84,
+      "actual": 2400.0,
+      "error": 560.84,
+      "error_percent": 23.37
+    },
+    {
+      "datetime": "2026-12-05 05:00:00",
+      "predicted": 2946.03,
+      "actual": 2446.04,
+      "error": 499.99,
+      "error_percent": 20.44
+    },
+    {
+      "datetime": "2026-12-05 06:00:00",
+      "predicted": 3021.11,
+      "actual": 2749.99,
+      "error": 271.12,
+      "error_percent": 9.86
+    },
+    {
+      "datetime": "2026-12-05 07:00:00",
+      "predicted": 3128.94,
+      "actual": 2901.99,
+      "error": 226.95,
+      "error_percent": 7.82
+    },
+    {
+      "datetime": "2026-12-05 08:00:00",
+      "predicted": 3169.42,
+      "actual": 3252.0,
+      "error": 82.58,
+      "error_percent": 2.54
+    },
+    {
+      "datetime": "2026-12-05 09:00:00",
+      "predicted": 3075.37,
+      "actual": 3100.0,
+      "error": 24.63,
+      "error_percent": 0.79
+    },
+    {
+      "datetime": "2026-12-05 10:00:00",
+      "predicted": 2867.32,
+      "actual": 2600.0,
+      "error": 267.32,
+      "error_percent": 10.28
+    },
+    {
+      "datetime": "2026-12-05 11:00:00",
+      "predicted": 2641.57,
+      "actual": 2450.0,
+      "error": 191.57,
+      "error_percent": 7.82
+    },
+    {
+      "datetime": "2026-12-05 12:00:00",
+      "predicted": 2504.51,
+      "actual": 1500.01,
+      "error": 1004.5,
+      "error_percent": 66.97
+    },
+    {
+      "datetime": "2026-12-05 13:00:00",
+      "predicted": 2509.71,
+      "actual": 2446.04,
+      "error": 63.67,
+      "error_percent": 2.6
+    },
+    {
+      "datetime": "2026-12-05 14:00:00",
+      "predicted": 2644.34,
+      "actual": 2901.99,
+      "error": 257.65,
+      "error_percent": 8.88
+    },
+    {
+      "datetime": "2026-12-05 15:00:00",
+      "predicted": 2861.71,
+      "actual": 2740.0,
+      "error": 121.71,
+      "error_percent": 4.44
+    },
+    {
+      "datetime": "2026-12-05 16:00:00",
+      "predicted": 3117.84,
+      "actual": 3252.0,
+      "error": 134.16,
+      "error_percent": 4.13
+    },
+    {
+      "datetime": "2026-12-05 17:00:00",
+      "predicted": 3377.67,
+      "actual": 3999.99,
+      "error": 622.32,
+      "error_percent": 15.56
+    },
+    {
+      "datetime": "2026-12-05 18:00:00",
+      "predicted": 3597.66,
+      "actual": 4000.0,
+      "error": 402.34,
+      "error_percent": 10.06
+    },
+    {
+      "datetime": "2026-12-05 19:00:00",
+      "predicted": 3720.23,
+      "actual": 3399.99,
+      "error": 320.24,
+      "error_percent": 9.42
+    },
+    {
+      "datetime": "2026-12-05 20:00:00",
+      "predicted": 3700.54,
+      "actual": 2876.01,
+      "error": 824.53,
+      "error_percent": 28.67
+    },
+    {
+      "datetime": "2026-12-05 21:00:00",
+      "predicted": 3545.51,
+      "actual": 3450.01,
+      "error": 95.5,
+      "error_percent": 2.77
+    },
+    {
+      "datetime": "2026-12-05 22:00:00",
+      "predicted": 3322.42,
+      "actual": 2980.01,
+      "error": 342.41,
+      "error_percent": 11.49
+    },
+    {
+      "datetime": "2026-12-05 23:00:00",
+      "predicted": 3118.8,
+      "actual": 2526.75,
+      "error": 592.05,
+      "error_percent": 23.43
+    },
+    {
+      "datetime": "2026-12-06 00:00:00",
+      "predicted": 2982.99,
+      "actual": 2800.0,
+      "error": 182.99,
+      "error_percent": 6.54
+    },
+    {
+      "datetime": "2026-12-06 01:00:00",
+      "predicted": 2898.37,
+      "actual": 2319.99,
+      "error": 578.38,
+      "error_percent": 24.93
+    },
+    {
+      "datetime": "2026-12-06 02:00:00",
+      "predicted": 2815.68,
+      "actual": 1850.0,
+      "error": 965.68,
+      "error_percent": 52.2
+    },
+    {
+      "datetime": "2026-12-06 03:00:00",
+      "predicted": 2713.08,
+      "actual": 2049.99,
+      "error": 663.09,
+      "error_percent": 32.35
+    },
+    {
+      "datetime": "2026-12-06 04:00:00",
+      "predicted": 2625.3,
+      "actual": 1599.99,
+      "error": 1025.31,
+      "error_percent": 64.08
+    },
+    {
+      "datetime": "2026-12-06 05:00:00",
+      "predicted": 2611.37,
+      "actual": 1500.01,
+      "error": 1111.36,
+      "error_percent": 74.09
+    },
+    {
+      "datetime": "2026-12-06 06:00:00",
+      "predicted": 2689.73,
+      "actual": 2319.99,
+      "error": 369.74,
+      "error_percent": 15.94
+    },
+    {
+      "datetime": "2026-12-06 07:00:00",
+      "predicted": 2803.3,
+      "actual": 2434.04,
+      "error": 369.26,
+      "error_percent": 15.17
+    },
+    {
+      "datetime": "2026-12-06 08:00:00",
+      "predicted": 2852.04,
+      "actual": 2000.0,
+      "error": 852.04,
+      "error_percent": 42.6
+    },
+    {
+      "datetime": "2026-12-06 09:00:00",
+      "predicted": 2768.77,
+      "actual": 2413.0,
+      "error": 355.77,
+      "error_percent": 14.74
+    },
+    {
+      "datetime": "2026-12-06 10:00:00",
+      "predicted": 1867.46,
+      "actual": 2749.99,
+      "error": 882.53,
+      "error_percent": 32.09
+    },
+    {
+      "datetime": "2026-12-06 11:00:00",
+      "predicted": 1657.52,
+      "actual": 2749.99,
+      "error": 1092.47,
+      "error_percent": 39.73
+    },
+    {
+      "datetime": "2026-12-06 12:00:00",
+      "predicted": 1538.71,
+      "actual": 2800.0,
+      "error": 1261.29,
+      "error_percent": 45.05
+    },
+    {
+      "datetime": "2026-12-06 13:00:00",
+      "predicted": 1564.52,
+      "actual": 3029.99,
+      "error": 1465.47,
+      "error_percent": 48.37
+    },
+    {
+      "datetime": "2026-12-06 14:00:00",
+      "predicted": 1722.02,
+      "actual": 3178.15,
+      "error": 1456.13,
+      "error_percent": 45.82
+    },
+    {
+      "datetime": "2026-12-06 15:00:00",
+      "predicted": 2670.95,
+      "actual": 2768.16,
+      "error": 97.21,
+      "error_percent": 3.51
+    },
+    {
+      "datetime": "2026-12-06 16:00:00",
+      "predicted": 2954.04,
+      "actual": 2999.98,
+      "error": 45.94,
+      "error_percent": 1.53
+    },
+    {
+      "datetime": "2026-12-06 17:00:00",
+      "predicted": 3242.63,
+      "actual": 3482.42,
+      "error": 239.79,
+      "error_percent": 6.89
+    },
+    {
+      "datetime": "2026-12-06 18:00:00",
+      "predicted": 3493.0,
+      "actual": 3450.01,
+      "error": 42.99,
+      "error_percent": 1.25
+    },
+    {
+      "datetime": "2026-12-06 19:00:00",
+      "predicted": 3647.32,
+      "actual": 2876.0,
+      "error": 771.32,
+      "error_percent": 26.82
+    },
+    {
+      "datetime": "2026-12-06 20:00:00",
+      "predicted": 3660.55,
+      "actual": 3092.5,
+      "error": 568.05,
+      "error_percent": 18.37
+    },
+    {
+      "datetime": "2026-12-06 21:00:00",
+      "predicted": 3539.36,
+      "actual": 3198.99,
+      "error": 340.37,
+      "error_percent": 10.64
+    },
+    {
+      "datetime": "2026-12-06 22:00:00",
+      "predicted": 3350.77,
+      "actual": 2521.01,
+      "error": 829.76,
+      "error_percent": 32.91
+    },
+    {
+      "datetime": "2026-12-06 23:00:00",
+      "predicted": 3182.04,
+      "actual": 1599.99,
+      "error": 1582.05,
+      "error_percent": 98.88
     }
   ],
   "historical_trend": [
+    {
+      "week": "2026-11-30 - 2026-12-06",
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-06",
+      "mape": 27.24,
+      "mae": 619.07,
+      "rmse": 736.79
+    },
     {
       "week": "2026-11-23 - 2026-11-29",
       "week_start": "2026-11-23",
@@ -2087,14 +2095,6 @@
       "mape": 30.82,
       "mae": 577.92,
       "rmse": 716.89
-    },
-    {
-      "week": "2026-10-05 - 2026-10-11",
-      "week_start": "2026-10-05",
-      "week_end": "2026-10-11",
-      "mape": 40.15,
-      "mae": 640.52,
-      "rmse": 826.06
     }
   ]
 }
